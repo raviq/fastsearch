@@ -219,7 +219,7 @@ fastsearch/
 make test
 ```
 
-The test suite validates: indexing, stats, single/multi-keyword search correctness, result ranking, context lines, ANSI highlighting, case insensitivity, edge cases, cross-format file types, performance under stress (500 files), and index persistence.
+The test suite validates the indexing, stats, single and multi-keyword search correctness, result ranking, context lines, ANSI highlighting, case insensitivity, edge cases, cross-format file types, performance under stress (500 files), and index persistence.
 
 ---
 
