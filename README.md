@@ -1,6 +1,6 @@
 # FastSearch
 
-A high-performance local file indexer and search engine written in C. Index entire directory trees and search across thousands of files in milliseconds with ranked results, context previews, and highlighted keywords.
+Local file indexer and search engine written. Indexes entire directory trees and search across thousands of files with ranked results, context previews, and highlighted keywords.
 
 ```
 $ ./fastsearch search database migration
