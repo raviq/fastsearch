@@ -208,7 +208,7 @@ fastsearch/
 ├── fastsearch.c        # Complete source (single-file, no dependencies)
 ├── Makefile            # Build, install, test, clean
 ├── README.md           # This file
-├── LICENSE             # MIT License
+├── LICENSE             # GPL v3
 ├── .gitignore          # Git ignore rules
 └── test/
     └── run_tests.sh    # Automated test suite (55 tests)
