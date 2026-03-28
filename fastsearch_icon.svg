@@ -1,0 +1,53 @@
+<svg width="100%" viewBox="0 0 680 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="lens-clip">
+      <circle cx="290" cy="135" r="82"/>
+    </clipPath>
+    <style>
+      @keyframes streak { 0%{opacity:0;transform:translateX(6px)} 60%{opacity:1} 100%{opacity:0;transform:translateX(-4px)} }
+      @keyframes pulse-ring { 0%,100%{opacity:0.18} 50%{opacity:0.38} }
+      @media (prefers-reduced-motion: no-preference) {
+        .streak1 { animation: streak 1.8s ease-in-out infinite 0s; }
+        .streak2 { animation: streak 1.8s ease-in-out infinite 0.2s; }
+        .streak3 { animation: streak 1.8s ease-in-out infinite 0.4s; }
+        .pulse-ring { animation: pulse-ring 2.4s ease-in-out infinite; }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer pulse ring -->
+  <circle cx="290" cy="135" r="100" fill="none" stroke="#1E3A5F" stroke-width="1" class="pulse-ring"/>
+
+  <!-- Badge circle background -->
+  <circle cx="290" cy="135" r="88" fill="#1E3A5F" opacity="0.07"/>
+
+  <!-- Lens fill -->
+  <circle cx="290" cy="135" r="82" fill="#0A2240" opacity="0.92"/>
+
+  <!-- Scan lines inside lens -->
+  <g clip-path="url(#lens-clip)">
+    <rect x="232" y="103" width="110" height="7" rx="3.5" fill="#00D4FF" opacity="0.85"/>
+    <rect x="232" y="125" width="75"  height="7" rx="3.5" fill="#00D4FF" opacity="0.65"/>
+    <rect x="232" y="147" width="48"  height="7" rx="3.5" fill="#00D4FF" opacity="0.45"/>
+    <rect class="streak1" x="232" y="103" width="110" height="7" rx="3.5" fill="#FFFFFF" opacity="0.15"/>
+    <rect class="streak2" x="232" y="125" width="75"  height="7" rx="3.5" fill="#FFFFFF" opacity="0.12"/>
+    <rect class="streak3" x="232" y="147" width="48"  height="7" rx="3.5" fill="#FFFFFF" opacity="0.10"/>
+  </g>
+
+  <!-- Lens ring -->
+  <circle cx="290" cy="135" r="82" fill="none" stroke="#00D4FF" stroke-width="5" opacity="0.9"/>
+  <circle cx="290" cy="135" r="75" fill="none" stroke="#00D4FF" stroke-width="1" opacity="0.25"/>
+
+  <!-- Handle -->
+  <line x1="352" y1="197" x2="408" y2="253" stroke="#1E3A5F" stroke-width="18" stroke-linecap="round"/>
+  <line x1="352" y1="197" x2="408" y2="253" stroke="#00D4FF" stroke-width="7" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Speed lines -->
+  <line x1="148" y1="117" x2="200" y2="117" stroke="#00D4FF" stroke-width="3"   stroke-linecap="round" opacity="0.70"/>
+  <line x1="136" y1="135" x2="200" y2="135" stroke="#00D4FF" stroke-width="2"   stroke-linecap="round" opacity="0.50"/>
+  <line x1="152" y1="153" x2="200" y2="153" stroke="#00D4FF" stroke-width="1.5" stroke-linecap="round" opacity="0.35"/>
+
+  <!-- Title -->
+  <text x="290" y="255" text-anchor="middle" font-family="'Anthropic Sans', sans-serif"
+        font-size="28" font-weight="500" fill="#1E3A5F" letter-spacing="3" opacity="0.9">fastsearch</text>
+</svg>
