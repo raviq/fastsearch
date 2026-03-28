@@ -225,6 +225,6 @@ The test suite validates the indexing, stats, single and multi-keyword search co
 
 ## License
 
-MIT License. See [LICENSE](LICENSE) for details.
+Distributed under the GNU General Public License v3.0. See [LICENSE](LICENSE) for details.
 
 © 2026 [Rafik Hadfi](mailto:rafik.hadfi@gmail.com)
