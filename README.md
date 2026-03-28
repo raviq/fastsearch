@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="fastsearch_icon.svg" width="400" alt="fastsearch logo"/>
+</p>
+
 # FastSearch
 
 Local file indexer and search engine. Indexes entire directory trees and search across thousands of files with ranked results, context previews, and highlighted keywords.
